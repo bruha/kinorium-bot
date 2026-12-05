@@ -17,7 +17,7 @@ The project is written in strict TypeScript and uses [grammY](https://grammy.dev
 ## Getting Started
 
 ```sh
-git clone https://github.com/frontco-de/kinorium-bot.git
+git clone https://github.com/bruha/kinorium-bot.git
 cd kinorium-bot
 nvm use
 corepack enable
