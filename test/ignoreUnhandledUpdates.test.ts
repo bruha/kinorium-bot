@@ -1,4 +1,4 @@
-import { type Update, type UserFromGetMe } from 'grammy/types'
+import { type BotFullInfo, type Update } from 'grammy/types'
 import { Api } from 'grammy/web'
 import { describe, expect, it, vi } from 'vitest'
 import ignoreUnhandledUpdates from '@/middlewares/ignoreUnhandledUpdates'
@@ -10,7 +10,7 @@ const botInfo = {
   is_bot: true,
   first_name: 'KinoriumBot',
   username: 'kinorium_bot',
-} as UserFromGetMe
+} as BotFullInfo
 const sender = { id: 42, is_bot: false, first_name: 'Test' }
 const groupChat = { id: -100, type: 'group' as const, title: 'Group' }
 
