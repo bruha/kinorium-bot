@@ -1,4 +1,4 @@
-import { type Update, type UserFromGetMe } from 'grammy/types'
+import { type BotFullInfo, type Update } from 'grammy/types'
 import { Api } from 'grammy/web'
 import { describe, expect, it } from 'vitest'
 import isMenuOwner from '@/menus/ownership'
@@ -9,7 +9,7 @@ const botInfo = {
   is_bot: true,
   first_name: 'KinoriumBot',
   username: 'kinorium_bot',
-} as UserFromGetMe
+} as BotFullInfo
 const owner = { id: 42, is_bot: false, first_name: 'Owner' }
 const bystander = { id: 43, is_bot: false, first_name: 'Bystander' }
 

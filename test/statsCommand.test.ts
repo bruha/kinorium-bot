@@ -2,7 +2,7 @@ import usersMigration from '@migrations/0001_create_users.sql'
 import migration from '@migrations/0002_create_usage_counters.sql'
 import dailyMigration from '@migrations/0003_daily_usage_counters.sql'
 import { env } from 'cloudflare:workers'
-import { type Update, type UserFromGetMe } from 'grammy/types'
+import { type BotFullInfo, type Update } from 'grammy/types'
 import { Api } from 'grammy/web'
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import createSendStats from '@/handlers/stats'
@@ -20,7 +20,7 @@ const botInfo = {
   is_bot: true,
   first_name: 'KinoriumBot',
   username: 'kinorium_bot',
-} as UserFromGetMe
+} as BotFullInfo
 
 function statsContext(
   senderId: number,
