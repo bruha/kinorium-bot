@@ -171,7 +171,7 @@ Writes run through `ctx.waitUntil`, so a D1 failure cannot delay or break an ans
 
 ## Automatic Deployments from `main`
 
-Connect the existing `kinorium-bot` Worker to the `frontco-de/kinorium-bot` repository under **Settings → Builds** in the Cloudflare dashboard. Configure:
+Connect the existing `kinorium-bot` Worker to the `bruha/kinorium-bot` repository under **Settings → Builds** in the Cloudflare dashboard. Configure:
 
 - Production branch: `main`
 - Root directory: `/`

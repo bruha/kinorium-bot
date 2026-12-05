@@ -3,7 +3,7 @@
   "version": "1.5.0",
   "private": true,
   "description": "Telegram bot for finding movies and tv-shows on Kinorium",
-  "repository": "https://github.com/frontco-de/kinorium-bot",
+  "repository": "https://github.com/bruha/kinorium-bot",
   "author": "Pylyp Borysov <bruha.mail@gmail.com>",
   "license": "MIT",
   "packageManager": "yarn@4.9.1",
