@@ -2879,6 +2879,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"js-yaml@npm:^5.5.1":
+  version: 5.5.1
+  resolution: "js-yaml@npm:5.5.1"
+  dependencies:
+    argparse: "npm:^3.0.3"
+  bin:
+    js-yaml: bin/js-yaml.mjs
+  checksum: 10c0/bfbb271056717cbdea2a49a2be9ea3bb427cc92c75848bf7982d64c59982f9355c8dae4b40b32ef475c6ae6f35d7e5383719ac8075d39e48d99e97c2ebc72a84
+  languageName: node
+  linkType: hard
+
 "json-schema-traverse@npm:^0.4.1":
   version: 0.4.1
   resolution: "json-schema-traverse@npm:0.4.1"
@@ -2917,7 +2928,7 @@ __metadata:
     eslint-plugin-n: "npm:^18.6.0"
     globals: "npm:^17.14.0"
     grammy: "npm:^1.48.0"
-    js-yaml: "npm:^5.4.1"
+    js-yaml: "npm:^5.5.1"
     prettier: "npm:^3.10.1"
     typescript: "npm:^5.9.3"
     vite: "npm:^8.4.0"
