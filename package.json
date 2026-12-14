@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "grammy": "^1.48.0",
-    "js-yaml": "^5.4.1"
+    "js-yaml": "^5.5.1"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.10.0",
